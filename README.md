@@ -141,6 +141,6 @@ venv\Scripts\activate      #activate the virtual environment
 <h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
 
 **Vinod Kumar Prajapat**  
-software Developer  
+Software Developer  
 📧 Email: vinodkumarpr21@gmail.com 
 🔗 [LinkedIn](https://www.linkedin.com/in/vinod-kumar-prajapat/)  
